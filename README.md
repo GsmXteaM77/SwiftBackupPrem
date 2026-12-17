@@ -30,6 +30,7 @@
 - [🔄 Configuration Export & Migration](#-configuration-export--migration)
 - [🛠️ Building from Source](#️-building-from-source)
 - [❓ Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
+- [📝 Changelog](CHANGELOG.md)
 - [🤝 Credits & Acknowledgements](#-credits--acknowledgements)
 - [⚖️ License & Disclaimer](#️-license--disclaimer)
 
@@ -277,6 +278,12 @@ The built APK will be located in `app/build/outputs/apk/release/app-release.apk`
 <summary><b>Q: How does DexKit work in this module?</b></summary>
 <p>Swift Backup obfuscates its classes with ProGuard/R8 across different releases. Instead of hardcoding static class names that break on every update, DexKit inspects bytecode structures dynamically at runtime to locate the required hooks automatically.</p>
 </details>
+
+---
+
+## 📝 Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for the list of changes.
 
 ---
 
